@@ -1,0 +1,10 @@
+Package: sorting
+Title: Sort Vectors via Known Algorithms
+Version: 0.0.1
+Authors@R: 
+    person("Vincent", "Flemming", , "vflemmin@uni-muenster.de", role = c("aut", "cre"))
+Description: The package sorts R-vectors using a selection of known sorting algorithms, such as bubble sort. It also allows users to benchmark and compare the implemented algorithms with each other and with R's built-in sort() function on custom datasets.
+License: CC0
+Config/roxygen2/version: 8.1.2
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
