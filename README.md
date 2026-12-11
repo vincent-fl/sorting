@@ -9,7 +9,7 @@ In addition, a function has been implemented to compare the execution time and m
 To install the package, run 
 ```r
 #install.packages("pak")
-pak::pak(“vincent-fl/sorting”)
+pak::pak("vincent-fl/sorting")
 ```
 
 ## Available sorting algorithms
