@@ -1,4 +1,4 @@
-# What is this project about?
+## What is this project about?
 The R package *sorting* is the final project for the course **Automation For R** by Jakub Nowosad. The assignment was to create an R package 
 based on what we learned in the course. The existence of unit tests was mentioned, but they were explicitly 
 outside the scope of the course. Therefore, unit tests were not implemented in this R package.\
