@@ -8,3 +8,5 @@ License: CC0
 Config/roxygen2/version: 8.1.2
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
+URL: https://github.com/vincent-fl/sorting
+BugReports: https://github.com/vincent-fl/sorting/issues
